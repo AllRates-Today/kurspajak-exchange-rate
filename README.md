@@ -32,35 +32,35 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Ministry of Finance of Indonesia (Kurs Pajak) — 25 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-16 by Ministry of Finance of Indonesia (Kurs Pajak) — 25 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | IDR | weekly | 12181.02 |
-| BND | IDR | weekly | 14230.01 |
-| CAD | IDR | weekly | 12910.85 |
-| CHF | IDR | weekly | 21695.11 |
-| CNY | IDR | weekly | 2763.27 |
-| DKK | IDR | weekly | 2671.01 |
-| EUR | IDR | weekly | 19961.66 |
-| GBP | IDR | weekly | 23940.51 |
-| HKD | IDR | weekly | 2349.48 |
-| INR | IDR | weekly | 198.45 |
-| JPY | IDR | weekly | 114.6325 |
-| KRW | IDR | weekly | 13.9 |
-| KWD | IDR | weekly | 58564.36 |
-| LKR | IDR | weekly | 55.29 |
+| AUD | IDR | weekly | 12065.12 |
+| BND | IDR | weekly | 14215.06 |
+| CAD | IDR | weekly | 12851.37 |
+| CHF | IDR | weekly | 21440.73 |
+| CNY | IDR | weekly | 2755.21 |
+| DKK | IDR | weekly | 2666.99 |
+| EUR | IDR | weekly | 19933.52 |
+| GBP | IDR | weekly | 23878.57 |
+| HKD | IDR | weekly | 2349.08 |
+| INR | IDR | weekly | 198.67 |
+| JPY | IDR | weekly | 114.2401 |
+| KRW | IDR | weekly | 13.91 |
+| KWD | IDR | weekly | 58591.73 |
+| LKR | IDR | weekly | 55.27 |
 | MMK | IDR | weekly | 8.76 |
-| MYR | IDR | weekly | 4428.95 |
-| NOK | IDR | weekly | 1868.35 |
-| NZD | IDR | weekly | 9958.19 |
-| PHP | IDR | weekly | 287.61 |
-| PKR | IDR | weekly | 66.59 |
-| SAR | IDR | weekly | 4904.51 |
-| SEK | IDR | weekly | 1781.29 |
-| SGD | IDR | weekly | 14232.8 |
-| THB | IDR | weekly | 542.15 |
-| USD | IDR | weekly | 18407 |
+| MYR | IDR | weekly | 4431.2 |
+| NOK | IDR | weekly | 1859.38 |
+| NZD | IDR | weekly | 9928.86 |
+| PHP | IDR | weekly | 287.05 |
+| PKR | IDR | weekly | 66.56 |
+| SAR | IDR | weekly | 4900.09 |
+| SEK | IDR | weekly | 1771.23 |
+| SGD | IDR | weekly | 14216.28 |
+| THB | IDR | weekly | 542.3 |
+| USD | IDR | weekly | 18397 |
 
 </details>
 
