@@ -1,6 +1,6 @@
 {
   "name": "kurspajak-exchange-rate",
-  "version": "1.3.33",
+  "version": "1.3.34",
   "description": "Official Ministry of Finance of Indonesia (Kurs Pajak) (Indonesia) weekly exchange rates — 25 currencies vs IDR, history since 2011. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "kurspajak",
